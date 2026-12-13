@@ -25,3 +25,17 @@
 - 受管格式默认：docx、doc、xlsx、xls、pptx、ppt、pdf、csv、md、txt、rtf、html、png、jpg、jpeg、svg。脚本、临时文件和隐藏文件不纳入管理。
 - 如果你在 Word 里直接保存了某个版本文件，插件会另存出下一个次版本；原版本文件本身仍保留你在磁盘上保存后的内容。
 - 每次生成以「代理的一轮」为单位；同一轮里反复保存不会产生多个主版本。
+
+## 安装
+
+```bash
+# 在工作区的插件目录下，通过 DSH 插件管理器安装
+# 或：Plugins > Add plugin，选择本目录
+```
+
+需要 DeepSeek Harness `^0.2.3-alpha.3`（见 `package.json` 的 `engines.dsh`）。
+
+## 许可证
+
+MIT
+
