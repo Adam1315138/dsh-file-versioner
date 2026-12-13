@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "File versioner",
+    "description": "Keeps numbered copies of generated documents automatically. Every completed agent turn that changes a tracked document creates the next major version (name_v1.0, name_v2.0, ...); a version file edited outside the agent, for example in Word, is detected and recorded as the next minor version (name_v1.1, name_v2.1, ...). Tracked formats: Word, Excel, PowerPoint, PDF, CSV, Markdown, plain text and images. Copies stay beside the original, and the file_versions tool lists documents, shows history, or captures a version immediately. Turn it off to stop all automatic copying; existing files are left untouched."
+  }
+}

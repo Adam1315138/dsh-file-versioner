@@ -1,0 +1,7 @@
+# dsh-file-versioner bundle patch: one Host row for the current profile.
+# The row watches session working directories and keeps numbered copies of
+# generated documents next to each original file.
+- insert:
+    - id: file-versioner
+      name: dsh-file-versioner
+      config: {}
